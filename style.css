@@ -1,0 +1,265 @@
+/* CSS is how you can add style to your website, such as colors, fonts, and positioning of your
+   HTML content. To learn how to do something, just try searching Google for questions like
+   "how to change link color." */
+@font-face {
+  font-family: 'duBellay';
+  src: url('fonts/dubellay.ttf'); 
+}
+@font-face{
+  font-family: 'Leander';
+  src: url('fonts/Leander.ttf');
+}
+@media (min-width: 40em) {
+	
+	.row {
+		display: grid;
+		grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: 1fr auto;
+    column-gap: 0.75em;
+	}
+
+}
+body {
+  background-color: black;
+  color: #3D3B2C;
+  font-family: duBellay;
+}
+h1{
+ margin-bottom: 5%; 
+}
+p{
+  font-family: Leander;
+  font-size: 1.125rem;
+}
+a {
+	color: #3d3b2c;
+	text-underline-offset: 3px;
+  line-height: 1.5;
+
+}
+a:hover {
+	/* border: 1px solid; */
+	text-decoration: none;
+}
+img{
+  width:100%;
+  
+}
+button {
+  font-family: Leander;
+  font-size: 1rem;
+  text-transform: lowercase;
+  letter-spacing: 2px;
+  background: #e6e5db;
+  color: #3d3b2c;
+  border: solid 1px #3d3b2c;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #3d3b2c;
+  color: #e6e5db;
+  /* border: solid 1px #3d3b2c; */
+}
+.button-box {
+  display:flex;
+  justify-content: center;
+}
+
+/*.site-container {*/
+/*  justify-content:center;*/
+/*}*/
+.garden-container{
+  width:1024px;
+  height:768px;
+  position: relative;
+  border: 2px solid white;
+  grid-column-start: 6;
+  
+}
+.info {
+ grid-column-start: 4; 
+}
+.info-button {
+    border-radius: 50%;
+    font-size: 1.5rem;
+    text-align: center;
+    font-family: duBellay; 
+}
+.background {
+  content: url("/media/background.JPG");
+}
+.left-side {
+  background: none;      /* Removes default gray background */
+  position: absolute;
+  top: 24%;
+  left: 0%;
+  border: none;          /* Removes default button border */
+  padding: 0;            /* Removes default padding spacing */
+  cursor: pointer;       /* Changes cursor to a pointer hand on hover */
+  outline: none;  
+}
+.left-side img {
+  display: block;        /* Prevents extra white-space gaps below the image */
+  position: absolute;
+  /* top: 0%; */
+}
+.left-side-default{
+  width: 318px;          /* Set your desired width */
+  height: auto;          /* Maintains correct image aspect ratio */
+}
+.left-side-default:hover{
+  filter: drop-shadow(10px 0px #ebd43b);
+}
+.right-side {
+  background: none;      /* Removes default gray background */
+  position: absolute;
+  top: 16%;
+  left: 69%;
+  border: none;          /* Removes default button border */
+  padding: 0;            /* Removes default padding spacing */
+  cursor: pointer;       /* Changes cursor to a pointer hand on hover */
+  outline: none;  
+}
+.right-side img {
+  display: block;        /* Prevents extra white-space gaps below the image */
+  position: absolute;
+}
+.right-side-default{
+  width: 305px;
+  height: auto;
+  transform: translate(12px, -40px);
+}
+.right-side-default:hover{
+  filter: drop-shadow(-10px 0px #ebd43b);
+}
+.middle{
+  background: none;      /* Removes default gray background */
+  position: absolute;
+  top: 22%;
+  left: 35%;
+  border: none;          /* Removes default button border */
+  padding: 0;            /* Removes default padding spacing */
+  cursor: pointer;       /* Changes cursor to a pointer hand on hover */
+  outline: none;  
+}
+.middle img {
+  display: block;        /* Prevents extra white-space gaps below the image */
+  position: absolute;
+}
+.middle-default {
+  width: 344px;
+  height: auto;
+}
+.middle-default:hover{
+  filter: drop-shadow(0px 10px #ebd43b);
+}
+.butterflies{
+  position:absolute;
+  width: 175px;
+}
+.orange{
+  top:60%;
+  left:55%;
+}
+.yellow{
+  top:75%;
+  left:25%;
+}
+/* Modal background */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+/* Show modal */
+.modal.show {
+  display: flex;
+}
+
+/* Modal box */
+.modal-content {
+  background: #e6e5db;
+  padding: 20px;
+  border-radius: 10px;
+  border: solid;
+  width: 90%;
+  max-width: 700px;
+  height: 500px;
+  position: relative;
+  animation: fadeIn 0.25s ease;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+/*.left {*/
+/*  background: ;*/
+/*}*/
+
+
+/*.close {*/
+/*  position: absolute;*/
+/*  top: 10px;*/
+/*  right: 15px;*/
+/*  font-size: 24px;*/
+/*  cursor: pointer;*/
+/*}*/
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.paper {
+  /*background:*/
+  /*  url("media/paper-texture-overlay.jpg") repeat,*/
+  /*  #FDFBDF;*/
+  /*  background-size: 100%;*/
+  /*  background-blend-mode: multiply;*/
+    padding: 20px 60px;
+  /*  min-height:stretch;*/
+
+}
+.back {
+  font-size: 1rem;
+}
+.back:hover{
+  text-decoration: underline; 
+  cursor: pointer;
+}
+.welcome-overlay {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    margin: 48px;
+    
+    z-index: 1;
+}
+
+.welcome-box {
+  background: #e6e5db;
+  padding: 36px;
+  border-radius: 10px;
+  border: solid;
+  width: 400px;
+  height: auto;
+  min-height: 150px;
+}
+
+.hidden {
+    display: none;
+}
+

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Sage Garden</title>
+    <!-- The style.css file allows you to change the look of your web pages.
+         If you include the next line in all your web pages, they will all share the same look.
+         This makes it easier to make new pages for your site. -->
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" type="image/x-icon" href="media/favicon.png">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  </head>
+  <body>
+  <div class="row">
+  <div class="welcome-overlay" id="welcome-overlay"> 
+    <div class="welcome-box" id="welcome-box">
+        <article id="welcome-box-text">
+            Loading...
+        </article>
+        <div class="button-box">
+          <button id="continue-btn">
+              Continue
+          </button>
+        </div>
+    </div>
+    </div>
+    
+    <div class="info">
+    <button class="info-button" id="info-button">?</button>
+    </div>
+  <div class="garden-container">
+    <img class="background">
+    <button class="left-side" id="left-side-button" type="button">
+      <img class="left-side-default" src="media/left-side.png" alt="Clickable Button">
+    </button>
+    <button class="right-side" id="right-side-button" type="button">
+      <img class="right-side-default" src="media/right-side.png" alt="Clickable Button">
+    </button>
+    <button class="middle" id="middle-button" type="button">
+      <img class="middle-default" src="media/middle.png" alt="Clickable Button">
+    </button>
+    <img class="butterflies orange" src="/media/holding/orange-butterfly.png">
+    <img class="butterflies yellow" src="/media/holding/yellowy-butterfly.png">
+      <!-- Modal -->
+  <div id="modalLeft" class="modal">
+    <div class="modal-content left-modal">
+      <span class="back">&larr; back</span>
+      <div class="paper">    
+       <main>
+          <article id="business-home">
+              Loading...
+          </article>
+      </main>
+      </div>
+    </div>
+  </div>
+    <div id="modalMiddle" class="modal">
+    <div class="modal-content middle-modal">
+      <!--<span class="close">&times;</span>-->
+      <div class="paper">
+       <main>
+          <article id="splits-home">
+              Loading...
+          </article>
+      </main>
+      </div>
+    </div>
+  </div>
+    <div id="modalRight" class="modal">
+    <div class="modal-content right-modal">
+      <!--<span class="close">&times;</span>-->
+      <div class="paper">
+        <main>
+          <article id="french-home">
+              Loading...
+          </article>
+        </main>
+      </div>
+    </div>
+  </div>
+    </div>
+    
+    
+  </div>
+    
+    <script src="script.js">
+//     document.getElementById("left-side").addEventListener("click", function() {
+//   alert("You clicked the tree button!");
+//   // Insert your actual website action code here
+// });
+    </script>
+  </body>
+</html>
